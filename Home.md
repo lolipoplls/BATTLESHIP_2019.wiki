@@ -27,9 +27,14 @@ A Battleship is a guessing game for two players in which players battle between 
 # User interface
 ![](https://i.kinja-img.com/gawker-media/image/upload/s--u0wqEXwu--/c_scale,f_auto,fl_progressive,q_80,w_800/19awpczn0l4bcjpg.jpg)
 
+The starting page for the game. Click the game start button to start the game.
+
 ![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/44d87515-da7c-4317-85ae-c34a1b4a0e4c/d92lvvj-992cca9e-ea30-46e0-8320-244362e4364c.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzQ0ZDg3NTE1LWRhN2MtNDMxNy04NWFlLWMzNGExYjRhMGU0Y1wvZDkybHZ2ai05OTJjY2E5ZS1lYTMwLTQ2ZTAtODMyMC0yNDQzNjJlNDM2NGMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.YDhTj9nnQsQnFdHYrr96iqAmffeV74M-iuVytHaZpX0)
 
+This is the main menu for the game. There is armory, expedition, factory, supply, formation, and also information about your profile in the game and also the resources that you have.
+
 ![](https://i.ytimg.com/vi/l7dcLGq7fVI/maxresdefault.jpg)
+This is the gameplay of the game where you will have to fight the enemies called the abyssal ship. There is a random number generator that will decide which route you are going to take in the particular map. 
 
 
 # Gameplay
