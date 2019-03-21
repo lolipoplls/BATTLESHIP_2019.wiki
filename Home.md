@@ -13,6 +13,7 @@ Welcome to the BATTLESHIP_2019 wiki!
 
 # Team and Title Details
 Game Name: Battleship Kantai Collection
+
 Team Member: Bryan Neo Chia Yung (100087197), Low Lip Shen (100088996), Caleb Teng Jia Yi (101209743) 
 
 # Overview of Gameplay
