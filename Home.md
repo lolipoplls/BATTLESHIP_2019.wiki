@@ -22,6 +22,13 @@ A Battleship is a guessing game for two players in which players battle between 
 
 # Game screens and flow
 ![flow](https://github.com/lolipoplls/BATTLESHIP_2019/raw/master/flow.png)
+
+
 # User interface
+
+
 # Gameplay
+Each player will have to set up their own battleship positions before finding an opponent. After getting an opponent thw two players will start guessing the positions of the opposite player's battleship positioning. 
+
+
 # Assets
