@@ -21,6 +21,7 @@ Team Member: Bryan Neo Chia Yung (100087197), Low Lip Shen (100088996), Caleb Te
 A Battleship is a guessing game for two players in which players battle between each other to achieve victory. The game is originally a pencil and paper game which dates from World War I. This game is later became famous in all kind of media in which it became all time favorites.
 
 # Game screens and flow
+![flow](https://github.com/lolipoplls/BATTLESHIP_2019/raw/master/flow.png)
 # User interface
 # Gameplay
 # Assets
