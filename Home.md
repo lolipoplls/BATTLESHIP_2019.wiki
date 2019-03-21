@@ -17,7 +17,8 @@ Game Name: Battleship Kantai Collection
 Team Member: Bryan Neo Chia Yung (100087197), Low Lip Shen (100088996), Caleb Teng Jia Yi (101209743) 
 
 # Overview of Gameplay
-A Battleship (戦艦 / せんかん , Senkan) is a large armored warship with a main battery consisting of heavy caliber guns. During the late 19th and early 20th centuries, the battleship was the most powerful type of warship and a fleet of battleships was vital for any nation that desired to maintain command of the sea.
+
+A Battleship is a guessing game for two players in which players battle between each other to achieve victory. The game is originally a pencil and paper game which dates from World War I. This game is later became famous in all kind of media in which it became all time favorites.
 
 # Game screens and flow
 # User interface
