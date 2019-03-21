@@ -5,11 +5,11 @@ Welcome to the BATTLESHIP_2019 wiki!
 
 # Table of Contents
 1. [Team and Title Details](#team-and-title-details)
-2. Overview of Gameplay
-3. Game screens and flow
-4. User interface
-5. Gameplay
-6. Assets
+2. [Overview of Gameplay](#overview-of-gameplay)
+3. [Game screens and flow](#game-screens-and-flow)
+4. [User interface](#user-interface)
+5. [Gameplay](#gameplay)
+6. [Assets](#asstes)
 
 # Team and Title Details
 # Overview of Gameplay
