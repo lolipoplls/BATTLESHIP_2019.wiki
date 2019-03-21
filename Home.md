@@ -32,3 +32,4 @@ Each player will have to set up their own battleship positions before finding an
 
 
 # Assets
+The assets required are images, audios, and codes.
