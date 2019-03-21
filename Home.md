@@ -1,4 +1,14 @@
 Welcome to the BATTLESHIP_2019 wiki!
 
-# ERROR404
-![](https://i.kym-cdn.com/photos/images/newsfeed/001/108/594/ce7.jpg)
+# Hello (poi!)
+![poi!](https://i.kym-cdn.com/photos/images/newsfeed/001/108/594/ce7.jpg)
+
+# Table of Contents
+1. Team and Title Details
+2. Overview of Gameplay
+3. Game screens and flow
+4. User interface
+5. Gameplay
+6. Assets
+
+
