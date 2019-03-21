@@ -25,7 +25,7 @@ A Battleship is a guessing game for two players in which players battle between 
 
 
 # User interface
-
+![](https://i.kinja-img.com/gawker-media/image/upload/s--u0wqEXwu--/c_scale,f_auto,fl_progressive,q_80,w_800/19awpczn0l4bcjpg.jpg)
 
 # Gameplay
 Each player will have to set up their own battleship positions before finding an opponent. After getting an opponent, two of the players will start guessing the positions of the opposite player's battleship positioning until one player loses all of their ships. If player one guessed the position of the other player, player one will get another chance to guess the position of enemy ships until he or she is unable to pinpoint the position of the enemy ship. 
