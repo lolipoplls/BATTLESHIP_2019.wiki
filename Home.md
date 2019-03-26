@@ -42,4 +42,21 @@ Each player will have to set up their own battleship positions before finding an
 
 
 # Assets
-The assets required are images, audios, and codes.
+The assets that are required for the game are visual, audio, and code.
+## Visual assets
+Some of the visual assets required include:
+1. Background picture
+2. Character art
+3. Icons and button designs
+
+## Audio assets
+Some of the audio assets required include:
+1. Background music
+2. Sound effects
+3. Character voice acting clips
+
+## Code assets
+Some of the code assets required include:
+1. Game engine
+2. Game specific libraries
+3. Game logic
