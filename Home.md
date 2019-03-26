@@ -9,7 +9,7 @@ Welcome to the BATTLESHIP_2019 wiki!
 3. [Game screens and flow](#game-screens-and-flow)
 4. [User interface](#user-interface)
 5. [Gameplay](#gameplay)
-6. [Assets](#asstes)
+6. [Assets](#assets)
 
 # Team and Title Details
 Game Name: Battleship Kantai Collection
