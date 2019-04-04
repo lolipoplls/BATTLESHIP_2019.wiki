@@ -10,4 +10,4 @@ To have a better sound/music in the game.
 Having a new challenge mode as the AI can have two moves whereas the player can only have one move at a time.
 
 # Scoreboard based on modes
-The scoreboard will be based on the players playing modes. Each mode will have its own scoreboard.
+The scoreboard will be based on the players' playing modes. Each mode will have its own scoreboard.
