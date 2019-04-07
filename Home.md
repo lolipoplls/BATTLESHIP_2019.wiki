@@ -65,7 +65,7 @@ Some of the code assets required include:
 3. Game logic
 
 # Coding Standards
-Naming Conventions:
-1. https://www.dofactory.com/reference/csharp-coding-standards
-XML Documentation Comments:
-1. https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/xmldoc/xml-documentation-comments
+## Naming Conventions:
+https://www.dofactory.com/reference/csharp-coding-standards
+## XML Documentation Comments:
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/xmldoc/xml-documentation-comments
