@@ -9,9 +9,9 @@ The message does not pop out sometimes, instead it straight took me back to the 
 When the player is in the menu, if the player hits escape, the game will quit without confirmation from the player. If the player is in the game or ship positioning, the player can hit escape button to surrender or quit the game but there is no instructions that the player can do that.
 # Vertical and Horizontal button
 The player can use the arrow buttons to change the placement of the ship to be vertical or horizontal but there is no information that the player can do that. 
-#Difficulty choice
+# Difficulty choice
 The game does not confirm or notify the player that the difficulty has changed. 
-#The shuffle button
+# The shuffle button
 If the player clicks too many times on the shuffle button, a sound notification will play but no message or notification popped up.
 # Destroyed notification
 The notification of the player destroying a ship should be larger so the player can see clearly that a ship has been destroyed.
