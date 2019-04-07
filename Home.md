@@ -63,3 +63,8 @@ Some of the code assets required include:
 1. Game engine
 2. Game specific libraries
 3. Game logic
+
+# Coding Standards
+Naming Conventions
+
+https://www.dofactory.com/reference/csharp-coding-standards
